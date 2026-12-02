@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Донмаз Буглуев - психолог в Краснодаре и онлайн</title>
+<meta name="description" content="Социальный психолог Донмаз Буглуев. Когнитивно-поведенческий подход. Консультации онлайн и очно в Краснодаре: самооценка, тревожность, эмоциональное истощение, перфекционизм.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<!--
+  Версия 23: в подвале только ФИО без пометки «уточнить», убрана подпись «Прототип сайта - Ирина Бовдуй».
+  Версия 22: «разобраться в себе» одной строкой; на первом экране оффер «бесплатное знакомство онлайн 20 минут» с кнопкой;
+  форма заявки заменена блоком «Давайте начнём со знакомства».
+  Версия 21: отступы между блоками меньше (108 -> 72 px); на компьютере тонкие линии с золотой точкой между светлыми блоками.
+  Версия 20: заголовок «Помогаю разобраться…»; карточки онлайн/очно одинаковой структуры - список и кнопки на одном уровне.
+  Версия 19: «Подход» - 3 стиля текста вместо 8 (подпись, заголовок, обычный текст); шаги - линия-путь,
+  которая заполняется при прокрутке, шаги появляются по очереди.
+  Версия 18: «Формат» без фото, две карточки рядом, цены 2 500 / 3 500 ₽; в меню «Отзывы» вместо «Подход»;
+  в подвале документы (политика + отдельное согласие на обработку ПДн), без Краснодара и Пн-Пт.
+  Версия 17: в «Онлайн» фото за ноутбуком вместо заглушки.
+  Версия 16: плашка «60-90 минут» - число золотым, «длится консультация» отдельной строкой.
+  Версия 15: плашка «60-90» не закрывает лицо; в «Обо мне» имя «Донмаз Буглуев»; «Формат» разделён на онлайн и очно, у каждого фото.
+  Версия 14: первый экран - один абзац вместо двух; неразрывные пробелы после коротких слов (нет висячих предлогов).
+  Версия 13: v12 + вернули блок отзывов из v7; фото кабинета меньше и целиком (без растяжения), рядом текст.
+  Версия 12: v7 + правки по брифу клиента (02.12.2026): фото, опыт на службе, подростки с 14 лет,
+  цены 2 500-5 000&nbsp;₽, мессенджеры MAX/WA/TG, приём Пн-Пт, форма заявки (заявки - в MAX),
+  блок отзывов убран (отзывов пока нет), политика конфиденциальности - privacy.html.
+  Версия 7: цвета полностью как в V3 (без бежевых полос, свечения и градиентов).
+  Версия 6 - сборная. Основа и порядок блоков - V4, цвета и шрифты - V3 (изумруд и золото).
+  Взято из других версий: шапка и «Важно знать» и вид вопросов - V3; шаги 01-04 - V5;
+  строка «Очно · Онлайн · время · Бережный темп», отзывы и вопросы - V1; отзывы - V5.
+-->
+<style>
+:root{
+  --bg:#F3EEE4; --card:#FBF8F2; --line:#E2D9C7;
+  --ink:#1D2A24; --muted:#5A645D;
+  --deep:#1E3A2F; --deep2:#24453A; --on-deep:#F1E9D8; --on-deep-muted:rgba(241,233,216,.75);
+  --gold:#B8955A; --gold2:#CDB07C; --soft:#E4E7DB;
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:14px; --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(26px,4.4vw,56px)}
+@media (max-width:980px){h1{font-size:clamp(26px,8.4vw,48px)}}
+.nw{white-space:nowrap}
+h2{font-size:clamp(32px,3.8vw,46px)}
+h3{font-size:23px}
+.gold{color:var(--gold)}
+.eyebrow{font:600 12px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.muted{color:var(--muted)}
+section{padding:clamp(48px,6vw,72px) 0}
+/* линии-разделители между светлыми блоками - только на компьютере */
+@media (min-width:981px){
+  section.line{position:relative}
+  section.line::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(1140px,calc(100% - 40px));height:1px;
+    background:linear-gradient(90deg,transparent,var(--line) 12%,var(--line) 88%,transparent)}
+  section.line::after{content:"";position:absolute;top:-4px;left:50%;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;
+    background:var(--bg);box-shadow:inset 0 0 0 1.5px var(--gold)}
+}
+.center{text-align:center}
+.sub{color:var(--muted);margin-top:12px;font-size:17px}
+.dark{background:var(--deep);color:var(--on-deep)}
+.dark .sub,.dark .muted{color:var(--on-deep-muted)}
+.ico{stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+
+/* плашка прототипа */
+.proto{background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:8px 20px}
+
+/* кнопки */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;border-radius:999px;font:600 13px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;border:1px solid transparent;transition:transform .2s var(--ease),filter .2s,background .2s}
+.btn-main{background:var(--deep);color:var(--on-deep)}
+.btn-main:hover{filter:brightness(1.18);transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--deep)}
+.btn-gold:hover{filter:brightness(1.1);transform:translateY(-2px)}
+.btn-line{border-color:currentColor;color:var(--deep)}
+.btn-line:hover{background:var(--soft)}
+
+/* заглушки - то, что нужно получить от клиента */
+.ph{border:1.5px dashed var(--gold);border-radius:var(--r);display:grid;place-items:center;text-align:center;color:var(--muted);font-size:13px;padding:16px}
+.tag-ph{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;border:1px dashed var(--gold);color:var(--gold);padding:3px 8px;border-radius:6px}
+.u-ph{border-bottom:1.5px dashed var(--gold)}
+
+/* шапка (как в V3) */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo svg{width:34px;height:34px;color:var(--deep)}
+.logo b{display:block;font:600 20px/1.1 var(--serif);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.logo small{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.menu{display:flex;gap:24px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.menu a{white-space:nowrap}
+.menu a:hover{color:var(--deep)}
+.nav .btn{padding:12px 22px}
+
+/* первый экран (V4) */
+.hero{position:relative;padding:clamp(40px,6vw,72px) 0 40px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;position:relative}
+.hero h1{margin:18px 0 20px}
+.hero .lead{font-size:19px;color:var(--muted);max-width:540px;margin-bottom:28px}
+.offer{max-width:540px;padding:22px 24px;border-radius:20px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold)}
+.offer-tag{display:inline-block;font:600 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--deep);background:color-mix(in srgb,var(--gold) 28%,transparent);padding:7px 12px;border-radius:999px}
+.offer p{margin:12px 0 18px;color:var(--muted)}
+.offer p b{color:var(--ink);font-weight:600}
+.hero p.desc{color:var(--muted);margin:14px 0 32px;max-width:520px}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.reach{display:flex;align-items:center;gap:12px;margin-top:30px;font-size:14px;color:var(--muted)}
+.dots{display:flex}
+.dots span{width:34px;height:34px;border-radius:50%;border:2px solid var(--bg);background:var(--deep);color:var(--gold);display:grid;place-items:center;margin-left:-8px;font-size:10px;font-weight:600}
+.dots span:first-child{margin-left:0}
+.photo{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden;border:1px solid var(--line);
+  background:radial-gradient(circle at 70% 25%,color-mix(in srgb,var(--gold) 35%,transparent),transparent 45%),linear-gradient(160deg,var(--soft),color-mix(in srgb,var(--deep) 30%,var(--card)))}
+.photo .ph{position:absolute;inset:18px;border-radius:20px;background:color-mix(in srgb,var(--card) 35%,transparent)}
+.photo-wrap{position:relative}
+.float{position:absolute;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:14px 18px;box-shadow:0 14px 40px -18px rgba(30,58,47,.5)}
+.float b{display:block;font:600 30px/1 var(--serif);color:var(--deep)}
+.float span{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
+.float b{white-space:nowrap}
+.float .num{font-style:normal;color:var(--gold)}
+.f1{right:-14px;bottom:36%}
+.f2{left:-18px;bottom:12%}
+
+/* настоящие фото */
+.photo img,.about-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo img{object-position:50% 20%}
+.about-photo{overflow:hidden}
+.about-photo img{object-position:70% 30%}
+.room{display:grid;grid-template-columns:minmax(0,720px) 1fr;gap:clamp(24px,4vw,48px);align-items:center;margin-top:40px}
+.room-img{position:relative;aspect-ratio:1672/941;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.room-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.room h3{font-size:28px;margin:12px 0 10px}
+.room p{color:var(--muted)}
+
+/* форма заявки */
+.intro-card{background:var(--deep2);border:1px solid rgba(241,233,216,.14);border-radius:22px;padding:clamp(24px,3vw,36px);display:grid;gap:14px}
+.intro-card h3{font-size:clamp(26px,2.6vw,32px)}
+.intro-card p{color:var(--on-deep-muted)}
+.intro-list{list-style:none;display:grid;gap:10px;padding:16px 0;border-top:1px solid rgba(241,233,216,.14)}
+.intro-list li{display:flex;gap:10px;align-items:center}
+.intro-list li:before{content:"";flex:none;width:18px;height:18px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--gold);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23CDB07C' stroke-width='3'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/10px no-repeat}
+.intro-card .btn{width:100%}
+.intro-card small{text-align:center;font-size:13px;color:var(--on-deep-muted)}
+.lead-form{background:var(--deep2);border:1px solid rgba(241,233,216,.14);border-radius:22px;padding:clamp(22px,3vw,32px);display:grid;gap:14px}
+.lead-form h3{font-size:26px}
+.lead-form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lead-form label{display:grid;gap:6px;font-size:13px;color:var(--on-deep-muted)}
+.lead-form input,.lead-form select,.lead-form textarea{font:400 16px/1.4 var(--sans);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 14px;width:100%}
+.lead-form textarea{min-height:90px;resize:vertical}
+.lead-form .agree{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--on-deep-muted)}
+.lead-form .agree input{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--gold)}
+.lead-form .agree a{text-decoration:underline;color:var(--on-deep)}
+.lead-form .btn{justify-self:start}
+.form-ok{display:none;padding:14px 16px;border-radius:12px;background:color-mix(in srgb,var(--gold) 22%,transparent);color:var(--on-deep)}
+.form-ok.show{display:block}
+.form-note{font-size:12px;color:var(--gold);border:1px dashed var(--gold);border-radius:10px;padding:8px 12px}
+
+/* коротко обо мне */
+.facts{margin-top:44px;border:1px solid var(--line);border-radius:22px;background:var(--card);padding:26px 28px}
+.facts .eyebrow{display:block;text-align:center;margin-bottom:20px}
+.facts ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.facts li{text-align:center;font:600 19px/1.3 var(--serif)}
+.facts li small{display:block;font:400 13px var(--sans);color:var(--muted);margin-top:4px}
+
+/* запросы - тёмная полоса V3, карточки V4 */
+.req-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px}
+.card{background:var(--deep2);border:1px solid rgba(241,233,216,.12);border-radius:22px;padding:30px;transition:border-color .3s,transform .3s}
+.card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.ring{width:52px;height:52px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--gold);display:grid;place-items:center;color:var(--gold);margin-bottom:20px}
+.ring svg{width:24px;height:24px}
+.card h3{margin-bottom:10px}
+.card .q{color:var(--on-deep);margin-bottom:10px;font-size:15px}
+.card p{color:var(--on-deep-muted);font-size:15px}
+
+/* как я работаю - V4 + шаги V5 */
+.ap-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+blockquote{margin-top:30px;padding-left:22px;border-left:2px solid var(--gold);font:500 italic 23px/1.4 var(--serif)}
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.step{padding:26px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.step i{display:block;font:600 40px/1 var(--serif);color:var(--gold);font-style:normal;margin-bottom:12px}
+.step h3{font-size:22px;margin-bottom:6px}
+.step p{color:var(--muted);font-size:15px}
+.note-small{color:var(--muted);font-size:14px;margin-top:18px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:36px}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:500;font-size:15px}
+.chip svg{width:20px;height:20px;color:var(--gold)}
+
+/* подход v19: один шрифт для текста, путь из 4 шагов с анимацией */
+.ap-text p{color:var(--muted);font-size:17px;margin-top:14px}
+.path{list-style:none;position:relative;display:grid;gap:14px;padding-left:0}
+.path::before,.path::after{content:"";position:absolute;left:23px;top:28px;bottom:28px;width:2px;border-radius:2px}
+.path::before{background:var(--line)}
+.path::after{background:var(--gold);transform:scaleY(0);transform-origin:top;transition:transform 1.8s var(--ease)}
+.path.in::after{transform:scaleY(1)}
+.path li{position:relative;display:grid;grid-template-columns:48px 1fr;gap:18px;align-items:start;padding:20px 22px 20px 0;border-radius:18px;
+  opacity:0;transform:translateX(18px);transition:opacity .7s var(--ease),transform .7s var(--ease),background .3s}
+.path.in li{opacity:1;transform:none}
+.path li:nth-child(2){transition-delay:.35s}.path li:nth-child(3){transition-delay:.7s}.path li:nth-child(4){transition-delay:1.05s}
+.path li:hover{background:var(--card)}
+.dot{position:relative;z-index:1;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--bg);border:2px solid var(--line);
+  font:600 15px/1 var(--sans);color:var(--muted);transition:background .5s,border-color .5s,color .5s}
+.path.in .dot{background:var(--deep);border-color:var(--deep);color:var(--gold2)}
+.path.in li:nth-child(1) .dot{transition-delay:.2s}.path.in li:nth-child(2) .dot{transition-delay:.7s}
+.path.in li:nth-child(3) .dot{transition-delay:1.2s}.path.in li:nth-child(4) .dot{transition-delay:1.7s}
+.path b{display:block;font:600 18px/1.3 var(--sans);color:var(--ink);margin-top:12px}
+.path p{color:var(--muted);margin-top:4px}
+@media (prefers-reduced-motion:reduce){.path li{opacity:1;transform:none}.path::after{transform:none}}
+
+/* обо мне (V4) */
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.about-photo{aspect-ratio:1;border-radius:28px;background:linear-gradient(160deg,var(--card),var(--soft));border:1px solid var(--line);position:relative}
+.about-photo .ph{position:absolute;inset:18px}
+.about p{color:var(--muted);margin-top:16px}
+.about p.hi{color:var(--ink);font-size:18px}
+.docs{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.doc{flex:1 1 200px;border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--card)}
+.doc b{display:block;font:600 19px var(--serif);margin-bottom:4px}
+.doc span{font-size:14px;color:var(--muted)}
+
+/* формат (V4) */
+.fmt-grid{display:grid;grid-template-columns:.85fr 1fr 1fr;gap:20px;align-items:stretch}
+.fmt-intro h2{margin:14px 0 14px}
+.checks{list-style:none;margin-top:26px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;color:var(--muted);font-size:15px}
+.checks li:before{content:"";flex:none;width:20px;height:20px;border-radius:50%;margin-top:2px;background:var(--deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23CDB07C' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+.plan{position:relative;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px 28px;display:flex;flex-direction:column}
+.plan.top{background:var(--deep);color:var(--on-deep);border-color:var(--deep);box-shadow:0 24px 60px -24px rgba(30,58,47,.6)}
+.plan.top .per,.plan.top ul{color:var(--on-deep-muted)}
+.plan .badge{position:absolute;top:-1px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--deep);font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:8px 16px;border-radius:0 0 12px 12px}
+.plan h3{font-size:32px}
+.plan .per{color:var(--muted);font-size:14px;margin-top:4px}
+.plan .price{font:600 38px/1.1 var(--serif);margin:22px 0 8px;white-space:nowrap}
+.plan .price small{display:block;margin-top:6px;font:400 15px var(--sans);opacity:.7;white-space:normal}
+.plan ul{list-style:none;margin:22px 0 28px;display:grid;gap:10px;font-size:14px;color:var(--muted)}
+.plan ul li:before{content:"·  ";color:var(--gold);font-weight:700}
+.plan .btn{margin-top:auto}
+
+/* формат v15: онлайн и очно - по строке, у каждого фото */
+.fmt-head{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:end}
+.fmt-head .checks{margin-top:0}
+.fmt-row{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch;margin-top:28px}
+.fmt-pic{position:relative;margin:0;border-radius:24px;overflow:hidden;border:1px solid var(--line);min-height:320px}
+.fmt-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 55%}
+.fmt-pic.ph{border:1.5px dashed var(--gold);background:var(--card)}
+
+.fmt-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px;align-items:stretch}
+
+/* важно знать (V3) */
+.limit{display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3vw,36px);align-items:center;padding:clamp(28px,4vw,48px);border-radius:22px}
+.limit .ring{width:88px;height:88px;margin:0}
+.limit .ring svg{width:34px;height:34px}
+.limit h2{font-size:clamp(26px,2.6vw,34px);margin-bottom:10px;color:var(--gold)}
+.limit p{opacity:.88}
+
+/* отзывы (V1 + V5) */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.review{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:58px 28px 28px;display:flex;flex-direction:column;gap:18px}
+.review:before{content:"“";position:absolute;top:14px;left:24px;font:600 72px/1 var(--serif);color:var(--gold)}
+.review blockquote{border:0;padding:0;margin:0;font:500 italic 21px/1.45 var(--serif)}
+.review cite{margin-top:auto;font-style:normal;font-size:14px;color:var(--muted)}
+.rev-note{text-align:center;margin-top:20px}
+
+/* вопросы (вид V3) */
+.faq{max-width:840px;margin:40px auto 0}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font:600 23px/1.3 var(--serif);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:16px;font:300 28px/1 var(--sans);color:var(--gold);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{padding:0 0 20px;color:var(--muted)}
+
+/* запись (V4) */
+.cta{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:start}
+.cta h2{font-size:clamp(30px,3.4vw,42px)}
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ct{display:flex;align-items:center;gap:12px;padding:16px 18px;border-radius:16px;border:1px solid rgba(241,233,216,.14);background:var(--deep2);transition:border-color .2s,transform .2s}
+.ct:hover{border-color:var(--gold);transform:translateY(-2px)}
+.ct svg{width:22px;height:22px;color:var(--gold);flex:none}
+.ct b{display:block;font-size:15px}
+.ct span{font-size:12px;color:var(--on-deep-muted)}
+
+/* подвал (V3) */
+.strip{border-bottom:1px solid rgba(241,233,216,.16);padding:22px 0}
+.strip ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+.strip li+li::before{content:"•";color:var(--gold);margin-right:28px}
+footer{padding:30px 0 120px;text-align:center}
+footer .fn{font:600 28px/1 var(--serif);letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+footer p{font-size:13px;opacity:.7;margin-top:12px}
+footer .docs-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 24px;opacity:.9}
+footer .docs-links a{text-decoration:underline;text-underline-offset:3px}
+
+.mbar{display:none}
+
+/* мобильное меню */
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:var(--card);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+.burger span{display:block;width:20px;height:1.5px;background:var(--ink);transition:transform .3s var(--ease),opacity .2s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.mnav{display:none}
+.mnav.open{display:flex;flex-direction:column;padding:8px 20px 22px;border-top:1px solid var(--line);background:var(--bg)}
+.mnav a:not(.btn){padding:14px 0;border-bottom:1px solid var(--line);font:600 22px/1.2 var(--serif)}
+.mnav .btn{margin-top:18px}
+
+/* окно записи */
+.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:rgba(18,32,26,.55);backdrop-filter:blur(4px);animation:fade .25s ease}
+.modal[hidden]{display:none}
+.modal-box{position:relative;width:100%;max-width:520px;max-height:calc(100vh - 40px);overflow:auto;background:var(--card);border-radius:24px;padding:clamp(26px,5vw,40px);box-shadow:0 30px 80px -20px rgba(0,0,0,.45);animation:up .35s var(--ease)}
+.modal-box h2{font-size:clamp(30px,5vw,38px);margin:12px 0 10px}
+.modal-x{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--bg);font:300 28px/1 var(--sans);color:var(--ink);cursor:pointer}
+.m-list{display:grid;gap:10px;margin-top:22px}
+.m-ct{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;background:var(--deep);color:var(--on-deep);transition:transform .2s var(--ease),filter .2s}
+.m-ct:hover{transform:translateY(-2px);filter:brightness(1.15)}
+.m-ct svg{width:24px;height:24px;color:var(--gold);flex:none}
+.m-ct b{display:block;font-size:16px}
+.m-ct small{font-size:13px;color:var(--on-deep-muted)}
+.m-note{margin-top:18px;font-size:13px;color:var(--muted);text-align:center}
+body.lock{overflow:hidden}
+@keyframes fade{from{opacity:0}}
+@keyframes up{from{opacity:0;transform:translateY(20px)}}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:380px){.logo svg{display:none}.logo b{font-size:17px;letter-spacing:.04em}.logo small{letter-spacing:.1em}.mbar a{letter-spacing:.04em;padding:14px 6px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.reveal{opacity:1;transform:none}}
+
+@media (max-width:1100px){.menu{display:none}.burger{display:flex}}
+@media (max-width:980px){
+  .fmt-head,.fmt-row,.fmt-row.rev,.fmt-cards{grid-template-columns:1fr}
+  .fmt-row.rev .fmt-pic{order:-1}
+  .fmt-pic{min-height:0;aspect-ratio:16/10}
+  .room{grid-template-columns:1fr}
+  .hero-grid,.ap-grid,.about-grid,.cta{grid-template-columns:1fr}
+  .photo-wrap{max-width:460px;width:100%;margin:0 auto}
+  .facts ul{grid-template-columns:repeat(2,1fr)}
+  .fmt-grid,.reviews{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .nav .btn{display:none}
+  .req-grid,.contacts,.steps,.lead-form .row{grid-template-columns:1fr}
+  .facts{padding:22px 16px}
+  .facts ul{gap:18px 12px}
+  .facts li{font-size:16px}
+  .facts li small{font-size:12px}
+  .card,.step{padding:24px}
+  .f1{right:8px}.f2{left:8px}
+  .limit{grid-template-columns:1fr;text-align:center}.limit .ring{margin:0 auto}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:55;gap:8px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line)}
+  .mbar a{flex:1;padding:14px 10px}
+}
+</style>
+</head>
+<body>
+
+<div class="proto">Прототип сайта · <b>пунктиром</b> отмечено то, что&nbsp;нужно уточнить у&nbsp;клиента · подготовила Ирина Бовдуй</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 54V16"/><path d="M32 40c-10 0-16-7-16-16 10 0 16 7 16 16z"/><path d="M32 40c10 0 16-7 16-16-10 0-16 7-16 16z"/><path d="M32 26c-5-4-6-10-3-16 5 4 6 10 3 16zM32 26c5-4 6-10 3-16-5 4-6 10-3 16z"/><path d="M18 54h28"/></g></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo"><svg><use href="#mark"/></svg><span><b>Донмаз Буглуев</b><small>социальный психолог</small></span></a>
+    <nav class="menu">
+      <a href="#requests">С&nbsp;чем помогаю</a>
+      <a href="#about">Обо мне</a>
+      <a href="#format">Формат</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a href="#contacts" data-book class="btn btn-main">Записаться</a>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Меню">
+    <a href="#requests">С&nbsp;чем помогаю</a>
+    <a href="#about">Обо мне</a>
+    <a href="#format">Формат</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#faq">Вопросы</a>
+    <a href="#contacts">Контакты</a>
+    <a href="#contacts" data-book class="btn btn-main">Записаться на&nbsp;консультацию</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- 1. Первый экран (V4) -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="reveal">
+        <span class="eyebrow">Психолог · Краснодар и&nbsp;онлайн</span>
+        <h1>Помогаю <span class="nw">разобраться в&nbsp;себе</span> <span class="gold">спокойно</span> и&nbsp;в&nbsp;своём темпе</h1>
+        <p class="lead">Тревога, усталость, сомнения в&nbsp;себе&nbsp;- вместе разберёмся, что&nbsp;их&nbsp;усиливает, и&nbsp;подберём способы справляться, которые подходят именно вам.</p>
+        <div class="offer">
+          <span class="offer-tag">Бесплатно</span>
+          <p><b>Знакомство онлайн&nbsp;- 20&nbsp;минут.</b> Расскажете, что&nbsp;вас беспокоит, и&nbsp;вместе решим, как&nbsp;лучше работать дальше.</p>
+          <a href="#contacts" data-book class="btn btn-main">Записаться на&nbsp;знакомство</a>
+        </div>
+      </div>
+      <div class="photo-wrap">
+        <div class="photo"><img src="img/donmaz-portret.webp" width="1086" height="1448" alt="Психолог Донмаз Буглуев в кабинете" fetchpriority="high"></div>
+        <div class="float f1"><b><em class="num">60-90</em>&nbsp;минут</b><span>длится консультация</span></div>
+        <div class="float f2"><b>Онлайн</b><span>и&nbsp;очно в&nbsp;Краснодаре</span></div>
+      </div>
+    </div>
+
+    <div class="facts reveal">
+      <span class="eyebrow">Коротко обо мне</span>
+      <ul>
+        <li>Диплом социального психолога<small>Университет «Синергия», 2024</small></li>
+        <li>Когнитивно-поведенческий подход<small>инструменты КПТ</small></li>
+        <li>Практика около года<small>в&nbsp;том числе на&nbsp;службе</small></li>
+        <li>Взрослые и&nbsp;подростки<small>с&nbsp;14 лет · онлайн и&nbsp;очно</small></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Запросы (карточки V4 на тёмной полосе V3) -->
+<section id="requests" class="dark">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Запросы</span>
+      <h2 style="margin-top:14px">С&nbsp;чем можно <span class="gold">обратиться</span></h2>
+      <p class="sub">Работаю со&nbsp;взрослыми и&nbsp;подростками с&nbsp;14 лет. Если вы&nbsp;узнали себя хотя бы&nbsp;в&nbsp;одном пункте&nbsp;- напишите, обсудим.</p>
+    </div>
+    <div class="req-grid">
+      <article class="card reveal">
+        <div class="ring"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div>
+        <h3>Самооценка и&nbsp;уверенность в&nbsp;себе</h3>
+        <p class="q">Сомневаетесь в&nbsp;своих силах или боитесь оценки окружающих?</p>
+        <p>Вместе разберём внутренний диалог и&nbsp;поищем способы сформировать более устойчивое и&nbsp;доброжелательное отношение к&nbsp;себе.</p>
+      </article>
+      <article class="card reveal">
+        <div class="ring"><svg class="ico" viewBox="0 0 24 24"><path d="M3 12h3l3-7 4 14 3-7h5"/></svg></div>
+        <h3>Тревожность и&nbsp;постоянное беспокойство</h3>
+        <p class="q">Часто переживаете о&nbsp;будущем, чувствуете напряжение?</p>
+        <p>Разберём, что&nbsp;усиливает беспокойство, и&nbsp;подберём способы справляться с&nbsp;ним в&nbsp;повседневной жизни.</p>
+      </article>
+      <article class="card reveal">
+        <div class="ring"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="8" width="16" height="9" rx="2"/><path d="M21 11v3M6 11v3"/></svg></div>
+        <h3>Эмоциональное истощение и&nbsp;снижение мотивации</h3>
+        <p class="q">Чувствуете усталость, потерю интереса к&nbsp;привычным занятиям?</p>
+        <p>Вместе разберёмся, что&nbsp;может влиять на&nbsp;ваше состояние, и&nbsp;определим посильные шаги.</p>
+      </article>
+      <article class="card reveal">
+        <div class="ring"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+        <h3>Перфекционизм и&nbsp;прокрастинация</h3>
+        <p class="q">Ставите себе слишком высокие требования, откладываете дела?</p>
+        <p>Обсудим, как&nbsp;ставить реалистичные цели, распределять усилия и&nbsp;легче принимать решения.</p>
+      </article>
+    </div>
+    <div class="center" style="margin-top:36px"><a href="#contacts" data-book class="btn btn-gold">Обсудить свой запрос</a></div>
+  </div>
+</section>
+
+<!-- 3. Как я работаю (текст V4 + шаги 01-04 из V5 + строка из V1) -->
+<section id="approach">
+  <div class="wrap">
+    <div class="ap-grid">
+      <div class="reveal ap-text">
+        <span class="eyebrow">Как&nbsp;я&nbsp;работаю</span>
+        <h2 style="margin:14px 0 20px">Когнитивно-поведенческий <span class="gold">подход</span></h2>
+        <p>Я&nbsp;использую инструменты КПТ&nbsp;- понятный и&nbsp;структурный способ разобраться, почему бывает трудно и&nbsp;что&nbsp;с&nbsp;этим делать. Моя задача&nbsp;- помочь вам лучше понять себя и&nbsp;свою ситуацию и&nbsp;двигаться в&nbsp;комфортном темпе.</p>
+        <p>Результат зависит от&nbsp;запроса и&nbsp;обстоятельств, поэтому я&nbsp;не&nbsp;обещаю конкретных изменений за&nbsp;определённое число встреч.</p>
+      </div>
+      <ol class="path" aria-label="Как проходят консультации">
+        <li><span class="dot">1</span><div><b>Знакомство</b><p>Вы&nbsp;рассказываете о&nbsp;своей ситуации и&nbsp;о&nbsp;том, что&nbsp;хотите изменить.</p></div></li>
+        <li><span class="dot">2</span><div><b>Разбор</b><p>Замечаем мысли и&nbsp;привычные реакции, которые усиливают трудности.</p></div></li>
+        <li><span class="dot">3</span><div><b>Способы</b><p>Ищем подходящие именно вам&nbsp;способы справляться.</p></div></li>
+        <li><span class="dot">4</span><div><b>Свой темп</b><p>Определяем посильные шаги и&nbsp;двигаемся без&nbsp;спешки.</p></div></li>
+      </ol>
+    </div>
+    <div class="chips reveal">
+      <span class="chip"><svg class="ico" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Очно</span>
+      <span class="chip"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Онлайн</span>
+      <span class="chip"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>60-90&nbsp;минут</span>
+      <span class="chip"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Пн-Пт</span>
+      <span class="chip"><svg class="ico" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 14-14 0 9-6 14-14 14z"/><path d="M5 19l7-7"/></svg>Бережный темп</span>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Обо мне (V4) -->
+<section id="about" class="about line">
+  <div class="wrap about-grid">
+    <div class="about-photo reveal"><img src="img/donmaz-kreslo.webp" width="1672" height="941" alt="Донмаз Буглуев в кресле в кабинете" loading="lazy"></div>
+    <div class="reveal">
+      <span class="eyebrow">Обо мне</span>
+      <h2 style="margin-top:14px">Здравствуйте! Меня зовут <span class="gold">Донмаз Буглуев</span></h2>
+      <p class="hi">Я&nbsp;дипломированный социальный психолог, практикую около года.</p>
+      <p>В&nbsp;2024 году окончил Московский финансово-промышленный университет «Синергия» (г. Москва). На&nbsp;консультациях использую инструменты когнитивно-поведенческого подхода.</p>
+      <p>Практиковал на&nbsp;службе&nbsp;- помогал ребятам, с&nbsp;которыми служил. Сейчас консультирую взрослых и&nbsp;подростков с&nbsp;14 лет.</p>
+      <div class="docs">
+        <div class="doc"><b>Диплом</b><span>Социальная психология, «Синергия», 2024</span></div>
+        <div class="doc ph" style="place-items:start;text-align:left"><span><span class="tag-ph">нужно от&nbsp;клиента</span><br><br>Скан диплома, курсы повышения квалификации</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Формат и стоимость (V4) -->
+<section id="format" class="line">
+  <div class="wrap">
+    <div class="fmt-head reveal">
+      <div>
+        <span class="eyebrow">Формат</span>
+        <h2 style="margin-top:14px">Выберите удобный <span class="gold">формат</span></h2>
+        <p class="muted" style="margin-top:12px">Консультация длится от&nbsp;60 до&nbsp;90&nbsp;минут.</p>
+      </div>
+      <ul class="checks">
+        <li>Конфиденциально</li>
+        <li>В&nbsp;комфортном для&nbsp;вас темпе</li>
+        <li>Приём с&nbsp;понедельника по&nbsp;пятницу</li>
+        <li>Запись через мессенджер или по&nbsp;телефону</li>
+      </ul>
+    </div>
+
+    <div class="fmt-cards">
+      <div class="plan reveal">
+        <h3>Онлайн</h3>
+        <p class="per">видеосвязь в&nbsp;MAX, WhatsApp или Telegram</p>
+        <p class="price">2&nbsp;500&nbsp;₽ <small>за&nbsp;встречу</small></p>
+        <ul><li>60-90&nbsp;минут</li><li>Из&nbsp;дома, в&nbsp;спокойной обстановке</li><li>Из&nbsp;любого города</li></ul>
+        <a href="#contacts" data-book class="btn btn-main">Записаться онлайн</a>
+      </div>
+      <div class="plan top reveal">
+        <span class="badge">Краснодар</span>
+        <h3>Очно</h3>
+        <p class="per">личная встреча в&nbsp;кабинете</p>
+        <p class="price">3&nbsp;500&nbsp;₽ <small>за&nbsp;встречу</small></p>
+        <ul><li>60-90&nbsp;минут</li><li>Живой контакт</li><li>Кабинет в&nbsp;Краснодаре, <span class="u-ph">адрес&nbsp;- уточнить</span></li></ul>
+        <a href="#contacts" data-book class="btn btn-gold">Записаться очно</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Важно знать (V3) -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="limit dark reveal">
+      <div class="ring"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3 3 20h18z"/><path d="M12 10v4M12 17v.5"/></svg></div>
+      <div>
+        <h2>Важно знать</h2>
+        <p>Я&nbsp;социальный психолог: не&nbsp;провожу клиническую диагностику и&nbsp;не&nbsp;занимаюсь лечением психических расстройств, зависимостей и&nbsp;тяжёлых депрессивных состояний. При&nbsp;таких трудностях рекомендую обратиться к&nbsp;профильному специалисту&nbsp;- психиатру или психотерапевту.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Отзывы (V1 + V5) - только реальные, с согласия клиентов -->
+<section id="reviews" class="about line">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Отзывы</span>
+      <h2 style="margin-top:14px">Отзывы <span class="gold">клиентов</span></h2>
+    </div>
+    <div class="reviews">
+      <figure class="review reveal"><blockquote>После нескольких встреч стало тише внутри. Появилось ощущение ясности и&nbsp;опоры.</blockquote><cite><span class="tag-ph">пример отзыва</span></cite></figure>
+      <figure class="review reveal"><blockquote>Очень бережный формат работы. Без&nbsp;давления, но&nbsp;с&nbsp;точными вопросами.</blockquote><cite><span class="tag-ph">пример отзыва</span></cite></figure>
+      <figure class="review reveal"><blockquote>Впервые смог спокойно говорить о&nbsp;том, что&nbsp;годами держал в&nbsp;себе.</blockquote><cite><span class="tag-ph">пример отзыва</span></cite></figure>
+    </div>
+    <p class="rev-note muted" style="font-size:14px">Здесь будут реальные отзывы&nbsp;- с&nbsp;согласия клиентов, имя можно сократить. Подойдут и&nbsp;скриншоты из&nbsp;мессенджера со&nbsp;скрытым именем.</p>
+  </div>
+</section>
+
+<!-- 8. Частые вопросы (вид V3, вопросы V1 + V3) -->
+<section id="faq" class="line">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Вопросы</span>
+      <h2 style="margin-top:14px">Частые <span class="gold">вопросы</span></h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary>Как&nbsp;понять, что&nbsp;мне&nbsp;нужен психолог?</summary><p>Если что-то беспокоит дольше пары недель, мешает спать, работать или общаться с&nbsp;близкими, это уже достаточный повод. Не&nbsp;нужно ждать, пока станет совсем тяжело.</p></details>
+      <details><summary>С&nbsp;кем вы&nbsp;работаете?</summary><p>Со&nbsp;взрослыми и&nbsp;подростками с&nbsp;14 лет, индивидуально. <span class="u-ph">Нужно ли&nbsp;для&nbsp;подростка согласие родителей&nbsp;- уточнить у&nbsp;Донмаза.</span></p></details>
+      <details><summary>Что&nbsp;если я&nbsp;не&nbsp;знаю, с&nbsp;чего начать?</summary><p>Это нормально. Не&nbsp;обязательно заранее формулировать запрос. На&nbsp;первой встрече вместе разберём ситуацию и&nbsp;поймём, что&nbsp;для&nbsp;вас&nbsp;сейчас важнее всего.</p></details>
+      <details><summary>Это останется между нами?</summary><p>Да, консультации конфиденциальны: я&nbsp;не&nbsp;передаю то, что&nbsp;вы&nbsp;рассказываете, третьим лицам. <span class="u-ph">Формулировку об&nbsp;исключениях&nbsp;- уточнить у&nbsp;Донмаза.</span></p></details>
+      <details><summary>Сколько встреч понадобится?</summary><p>Результат зависит от&nbsp;запроса и&nbsp;обстоятельств человека, поэтому я&nbsp;не&nbsp;обещаю конкретных изменений за&nbsp;определённое число встреч. Двигаемся в&nbsp;комфортном для&nbsp;вас&nbsp;темпе.</p></details>
+      <details><summary>Онлайн работает так же, как&nbsp;очно?</summary><p>Консультации проходят онлайн или очно в&nbsp;Краснодаре&nbsp;- как&nbsp;вам&nbsp;удобнее. Онлайн-встречи&nbsp;- по&nbsp;видеосвязи в&nbsp;MAX, WhatsApp или Telegram. Нужны спокойное место, где вас&nbsp;не&nbsp;услышат, и&nbsp;стабильный интернет.</p></details>
+      <details><summary>Как&nbsp;записаться?</summary><p>Напишите в&nbsp;MAX, WhatsApp или Telegram или позвоните&nbsp;- я&nbsp;свяжусь с&nbsp;вами и&nbsp;подберём время. Приём с&nbsp;понедельника по&nbsp;пятницу. <span class="u-ph">Часы приёма, когда и&nbsp;как&nbsp;оплата, условия переноса&nbsp;- уточнить.</span></p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Запись (V4) -->
+<section id="contacts" class="dark">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div>
+        <span class="eyebrow">Запись</span>
+        <h2 style="margin:14px 0 14px">Напишите, если хотите <span class="gold">обсудить свой запрос</span></h2>
+        <p class="muted">Отвечу, расскажу о&nbsp;формате и&nbsp;подберём удобное время. Достаточно пары слов о&nbsp;том, что&nbsp;вас&nbsp;беспокоит.</p>
+      <div class="contacts" style="margin-top:28px">
+        <a class="ct" href="https://t.me/donmaz_nurullahovich" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/><path d="M9 13l8-6"/></svg><div><b>Telegram</b><span>@donmaz_nurullahovich</span></div></a>
+        <a class="ct" href="https://wa.me/79953220962" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg><div><b>WhatsApp</b><span>написать в&nbsp;чат</span></div></a>
+        <a class="ct" href="https://max.ru/u/f9LHodD0cOLXTUJtXvfyx0-tKCJF2pC5kTmJlCMhf9jORn4yTAib8PZDsG4" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="4"/><path d="M8 21l3-3"/></svg><div><b>MAX</b><span>написать в&nbsp;MAX</span></div></a>
+        <a class="ct" href="tel:+79953220962"><svg class="ico" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><b>+7&nbsp;995 322-09-62</b><span>позвонить</span></div></a>
+      </div>
+      </div>
+      <div class="intro-card">
+        <span class="eyebrow">Ваш первый шаг</span>
+        <h3>Давайте начнём со&nbsp;знакомства</h3>
+        <p>Не&nbsp;обязательно заранее знать, с&nbsp;каким запросом идти к&nbsp;психологу. На&nbsp;первой встрече обсудим, что&nbsp;вас беспокоит, и&nbsp;наметим, как&nbsp;можно работать дальше.</p>
+        <ul class="intro-list">
+          <li>20&nbsp;минут онлайн, один на&nbsp;один</li>
+          <li>Бесплатно</li>
+          <li>Конфиденциально</li>
+          <li>Без обязательств продолжать</li>
+        </ul>
+        <a href="#contacts" data-book class="btn btn-gold">Записаться на&nbsp;знакомство</a>
+        <small>Видеосвязь в&nbsp;MAX, WhatsApp или Telegram</small>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="dark">
+  <div class="strip" style="border-top:1px solid rgba(241,233,216,.16)"><div class="wrap"><ul><li>Онлайн</li><li>Очно</li><li>60-90&nbsp;минут</li></ul></div></div>
+  <footer><div class="wrap">
+    <p class="fn">Донмаз Буглуев</p>
+    <p>Социальный психолог · © 2026</p>
+    <p class="docs-links"><a href="privacy.html">Политика конфиденциальности</a><a href="soglasie.html">Согласие на&nbsp;обработку персональных данных</a></p>
+    <p>Буглуев Донмаз Нуруллахович</p>
+  </div></footer>
+</div>
+
+<div class="mbar">
+  <a class="btn btn-main" href="#contacts" data-book>Записаться</a>
+  <a class="btn btn-line" href="tel:+79953220962">Позвонить</a>
+</div>
+
+<!-- Окно записи поверх сайта -->
+<div class="modal" id="book" role="dialog" aria-modal="true" aria-labelledby="book-title" hidden>
+  <div class="modal-box">
+    <button class="modal-x" type="button" aria-label="Закрыть">&times;</button>
+    <span class="eyebrow">Запись</span>
+    <h2 id="book-title">Записаться на <span class="gold">консультацию</span></h2>
+    <p class="muted">Выберите удобный способ связи. Можно написать коротко&nbsp;- «хочу записаться», остальное обсудим.</p>
+    <div class="m-list">
+      <a class="m-ct" href="https://t.me/donmaz_nurullahovich" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/><path d="M9 13l8-6"/></svg><span><b>Telegram</b><small>@donmaz_nurullahovich</small></span></a>
+      <a class="m-ct" href="https://wa.me/79953220962" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg><span><b>WhatsApp</b><small>написать в&nbsp;чат</small></span></a>
+      <a class="m-ct" href="https://max.ru/u/f9LHodD0cOLXTUJtXvfyx0-tKCJF2pC5kTmJlCMhf9jORn4yTAib8PZDsG4" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="4"/><path d="M8 21l3-3"/></svg><span><b>MAX</b><small>написать в&nbsp;MAX</small></span></a>
+      <a class="m-ct" href="tel:+79953220962"><svg class="ico" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><b>+7&nbsp;995 322-09-62</b><small>позвонить</small></span></a>
+    </div>
+    <p class="m-note">Онлайн или очно в&nbsp;Краснодаре · Пн-Пт · 60-90&nbsp;минут · конфиденциально</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var header=document.querySelector('header'),burger=document.querySelector('.burger'),mnav=document.getElementById('mnav');
+  function closeMenu(){mnav.classList.remove('open');burger.setAttribute('aria-expanded','false')}
+  burger.addEventListener('click',function(){var o=mnav.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+
+  /* переход к разделам меню */
+  document.querySelectorAll('a[href^="#"]:not([data-book])').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var id=a.getAttribute('href').slice(1),el=id==='top'?document.body:document.getElementById(id);
+      if(!el)return;
+      e.preventDefault();closeMenu();
+      var y=id==='top'?0:el.getBoundingClientRect().top+window.pageYOffset-header.offsetHeight+1;
+      window.scrollTo({top:y,behavior:'smooth'});
+      try{history.replaceState(null,'','#'+id)}catch(err){}
+    });
+  });
+
+  /* окно записи */
+  var modal=document.getElementById('book'),last=null;
+  function openBook(e){e.preventDefault();closeMenu();last=document.activeElement;modal.hidden=false;document.body.classList.add('lock');modal.querySelector('.modal-x').focus()}
+  function closeBook(){modal.hidden=true;document.body.classList.remove('lock');if(last)last.focus()}
+  document.querySelectorAll('[data-book]').forEach(function(b){b.addEventListener('click',openBook)});
+  modal.querySelector('.modal-x').addEventListener('click',closeBook);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeBook()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeBook()});
+})();
+(function(){
+  if(!('IntersectionObserver' in window)){document.querySelectorAll('.reveal,.path').forEach(function(el){el.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+  document.querySelectorAll('.reveal,.path').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
