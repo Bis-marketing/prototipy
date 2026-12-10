@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Зимний портрет · Образец календаря на 2027 год</title>
+  <link rel="stylesheet" href="style.css?v=14.2">
+  <link rel="stylesheet" href="theme.css?v=14">
+  <link rel="stylesheet" href="snow.css?v=16">
+  <script defer src="snow.js?v=17"></script>
+  <link rel="stylesheet" href="calendar.css?v=27">
+  <script src="calendar-latest.js?v=34" defer></script>
+  <script src="calendar-collections.js?v=37" defer></script>
+  <script src="calendar-thumbnails.js?v=37" defer></script>
+  <script defer src="calendar.js?v=33"></script>
+</head>
+<body class="calendar-sample">
+  <script>
+    if (new URLSearchParams(location.search).has('embed')) document.body.classList.add('is-embed');
+  </script>
+  <main class="wrap">
+    <div class="calendar-sample-heading">
+      <div class="snow-controls">
+        <a class="btn secondary sample-back" href="index.html#calendars" data-sample-back>← Назад</a>
+        <a class="quiet-link" href="index.html#calendars">Все календари</a>
+      </div>
+      <h1>Золотой праздник</h1>
+      <p>Пробный макет А4. Все месяцы на&nbsp;одном листе.</p>
+    </div>
+    <figure class="calendar-sample-frame" data-calendar-sample></figure>
+  </main>
+  <script>
+    const back = document.querySelector('[data-sample-back]');
+    let sameSite = false;
+    try { sameSite = document.referrer && new URL(document.referrer).origin === location.origin; } catch (e) {}
+    if (sameSite && history.length > 1) {
+      back.addEventListener('click', event => { event.preventDefault(); history.back(); });
+    }
+  </script>
+  <style>
+    .calendar-sample .snow-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+    .sample-back { margin: 0; }
+    .calendar-sample .snow-controls .quiet-link { margin-right: auto; }
+    .is-embed .snow-controls, .is-embed .snow-toggle { display: none !important; }
+    .is-embed .calendar-sample-heading { padding-top: .5rem; }
+  </style>
+</body>
+</html>

@@ -1,0 +1,42 @@
+:root {
+ --ink:#14213e;--muted:#415579;--red:#184bbb;--deep:#123780;--paper:#f0f7ff;--line:#c3d8f6;--white:#fcfeff;
+ --glow:#2465d9;--shade:#0b225a;--tint:#dcecff;--wash:#edf6ff;--highlight:#f7fbff;--gold:#bfe7ff;--gold-strong:#a6d9fc;--shadow:rgba(15,53,127,.16);
+}
+body{background:radial-gradient(ellipse at 2% 7%,var(--tint),transparent 35rem),var(--paper)}
+.demo{padding:0;background:var(--shade);color:var(--highlight)}
+.preview-bar{padding:.38rem 0;text-align:left}
+.preview-bar>span{font-size:.875rem}
+header{background:color-mix(in srgb,var(--paper),transparent 15%);border-bottom:1px solid var(--line);margin-bottom:1.05rem}
+.hero,.bundle{
+ color:var(--highlight);
+ background:radial-gradient(ellipse at 12% 2%,var(--glow),transparent 66%),linear-gradient(135deg,var(--deep) 22%,var(--shade) 90%);
+ box-shadow:0 .7rem 2rem var(--shadow);
+ position:relative;
+ border:1px solid var(--deep);
+}
+.hero-copy,.bundle .body{position:relative;isolation:isolate}
+.hero-copy:before,.bundle .body:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:
+ radial-gradient(circle at 8% 15%,#f0fcff 0 1px,transparent 2.8px),
+ radial-gradient(circle at 89% 13%,#d1efff 0 1px,transparent 3px),
+ radial-gradient(circle at 76% 88%,#97d8ff 0 1.5px,transparent 4px),
+ radial-gradient(circle at 20% 91%,#d6f1ff 0 1px,transparent 3px),
+ radial-gradient(circle at 95% 73%,#e0f6ff 0 1px,transparent 2px);
+}
+.hero h1,.bundle h2{color:#f9fcff}
+.hero-copy>.eyebrow,.bundle .eyebrow,.bundle small{color:var(--gold)}
+.hero-copy>p:not(.eyebrow){color:#e9f4ff}
+.hero img,.bundle img{box-shadow:0 0 0 1px #bde3ff66;position:relative}
+.hero .btn,.bundle .btn{background:var(--gold);border-color:var(--gold);color:#102b60;box-shadow:0 .2rem .7rem #3819002b}
+.hero .btn:hover,.bundle .btn:hover{background:#dff4ff;border-color:#dff4ff}
+.hero .btn:focus-visible,.bundle .btn:focus-visible{outline-color:var(--gold-strong)}
+.card{box-shadow:0 .35rem 1rem var(--shadow)}
+.card.featured{border-color:var(--red)}
+.badge{background:var(--tint);color:var(--deep)}
+.bundleprice .badge{background:var(--gold);color:#102b60}
+.secondary:hover,.options button[aria-pressed=true],.template[aria-pressed=true]{background:var(--tint)}
+.steps article{border-color:var(--line)}
+.partners,footer{background:var(--tint)}
+input,textarea{border-color:color-mix(in srgb,var(--red),#888 55%)}
+.template{background:var(--wash)}
+th,td{border-color:var(--line)}
+@media(max-width:520px){header{margin-bottom:.65rem}.hero-copy:before{opacity:.7}}

@@ -1,0 +1,177 @@
+@font-face {
+  font-family: "Marck Script";
+  src: url("letter/MarckScript-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Letter Literata";
+  src: url("letter/literata-normal-cyrillic.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+0400-052F, U+2116;
+}
+@font-face {
+  font-family: "Letter Literata";
+  src: url("letter/literata-normal-latin.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+0000-024F, U+2000-206F;
+}
+.letter-feature {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1fr);
+  align-items: center;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 .4rem 1.3rem var(--shadow);
+}
+.letter-feature-image {
+  display: grid;
+  justify-items: center;
+  gap: .8rem;
+  align-self: stretch;
+  margin: 0;
+  padding: clamp(1rem, 3.2vw, 2rem);
+  background: radial-gradient(ellipse at center, var(--wash), var(--tint));
+}
+.letter-feature-image a {
+  position: relative;
+  display: block;
+  width: min(100%, 16rem);
+  overflow: hidden;
+  border-radius: .45rem;
+  box-shadow: 0 .35rem 1rem var(--shadow);
+}
+.letter-feature-image a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(116deg, transparent 30%, #ffe0a86b 44%, #fff8dfbb 50%, #ffe6ad65 56%, transparent 70%);
+  opacity: 0;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .letter-feature-image a.preview-in-view::after {
+    animation: letter-glint 1.65s ease-out .15s;
+  }
+}
+@keyframes letter-glint {
+  0% { transform: translateX(-100%); opacity: 0; }
+  28%, 65% { opacity: .9; }
+  100% { transform: translateX(100%); opacity: 0; }
+}
+.letter-feature-image img,
+.letter-result img,
+.letter-result canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .45rem;
+}
+.letter-result :is(img, canvas) { box-shadow: 0 .35rem 1rem var(--shadow); }
+.letter-feature figcaption,
+.letter-result figcaption {
+  font-size: .9rem;
+  text-align: center;
+  color: var(--muted);
+}
+.letter-feature-copy { padding: clamp(1.2rem, 4.5vw, 3.6rem); }
+.letter-feature-copy h2 + p { max-width: 41ch; margin-top: .85rem; }
+.letter-format { font-size: .92rem; color: var(--muted); }
+.letter-feature .price { margin-block: 1.2rem .85rem; }
+.letter-workspace { margin-block: clamp(1.3rem, 4vw, 2.8rem) 3rem; }
+.letter-heading { margin: 1rem 0 1.6rem; }
+.letter-heading h1 { font-size: clamp(2.4rem, 5.4vw, 4.7rem); }
+.letter-heading p { margin-top: .6rem; }
+.letter-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
+  gap: clamp(1.1rem, 4vw, 3.2rem);
+  align-items: start;
+}
+.letter-form {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid var(--line);
+  background: var(--white);
+  border-radius: .9rem;
+  box-shadow: 0 .35rem 1rem var(--shadow);
+}
+.letter-form h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 1.1rem; }
+.letter-form input, .letter-form textarea { caret-color: var(--red); }
+.letter-form :is(input, textarea)::placeholder { color: var(--muted); opacity: .9; }
+.letter-form .btn:disabled {
+  cursor: default;
+  background: var(--wash);
+  border-color: var(--line);
+  color: var(--muted);
+}
+.letter-form-actions { margin: 1rem 0 .75rem; }
+#letter-status { margin-top: .65rem; font-size: .95rem; }
+.letter-result { width: min(100%, 26rem); min-width: 0; justify-self: center; overflow-wrap: anywhere; }
+.letter-result figure { margin: 0; }
+.letter-result figcaption { margin-top: .65rem; }
+.letter-result details { margin-top: .9rem; }
+.letter-result details p { margin-top: .7rem; }
+/* Письмо крупнее, подпись перенесена в колонку с текстом */
+.letter-feature { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.letter-feature-image a { width: min(100%, 25rem); cursor: zoom-in; }
+.zoom-hint {
+  position: absolute;
+  right: .6rem;
+  bottom: .6rem;
+  padding: .3rem .65rem;
+  border-radius: 2rem;
+  background: #0f1d3ccc;
+  color: #fff;
+  font-size: .85rem;
+  font-weight: 650;
+}
+.zoom-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-weight: 650;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.letter-hint { margin: -.45rem 0 .85rem; font-size: .9rem; }
+.zoom-dialog {
+  width: min(940px, calc(100vw - 1.4rem));
+  max-width: none;
+  max-height: 96dvh;
+  padding: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: transparent;
+  border: 0;
+}
+.zoom-dialog img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  border-radius: .6rem;
+}
+.zoom-dialog .close-form {
+  position: sticky;
+  top: .7rem;
+  z-index: 2;
+  height: 0;
+  display: flex;
+  justify-content: flex-end;
+  padding-right: .7rem;
+}
+.zoom-dialog .close {
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 .2rem .6rem #0004;
+}
+@media (max-width: 670px) {
+  .letter-feature,
+  .letter-layout { grid-template-columns: minmax(0, 1fr); }
+  .letter-feature-copy { grid-row: 1; }
+  .letter-feature-image a { width: min(100%, 20rem); }
+}

@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f0f7ff">
+  <meta name="description" content="Новогодние цифровые подарки: фото с Дедом Морозом, календари на 2027 год и видеопоздравления.">
+  <title>Новогоднее чудо · Фото и подарки от Деда Мороза</title>
+  <link rel="stylesheet" href="style.css?v=32">
+  <link rel="stylesheet" href="theme.css?v=14">
+  <link rel="stylesheet" href="snow.css?v=16">
+  <script defer src="snow.js?v=17"></script>
+  <link rel="stylesheet" href="calendar.css?v=27">
+  <link rel="stylesheet" href="letter.css?v=19">
+  <script src="calendar-latest.js?v=34" defer></script>
+  <script src="calendar-collections.js?v=37" defer></script>
+  <script src="calendar-thumbnails.js?v=37" defer></script>
+  <script defer src="calendar.js?v=34"></script>
+  <script defer src="site.js?v=1"></script>
+  <script defer src="currency.js?v=1"></script>
+  <script defer src="app.js?v=28"></script>
+</head>
+<body>
+  <a class="skip-link" href="#top">Перейти к&nbsp;содержимому</a>
+  <div class="demo">
+    <div class="wrap preview-bar snow-controls">
+      <span>Демо-витрина · оплата и&nbsp;отправка заказов отключены</span>
+    </div>
+  </div>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top">Новогоднее чудо</a>
+      <nav aria-label="Основное меню">
+        <a href="#catalog">Подарки</a>
+        <a href="#letter">Письмо</a>
+        <a href="#how">Как это&nbsp;работает</a>
+        <a href="#safe">Безопасность фото</a>
+        <a href="partners.html">Партнёрам</a>
+      </nav>
+      <div class="bar-tools">
+        <span class="days-pill" data-days>До&nbsp;Нового года</span>
+        <span data-currency-slot></span>
+      </div>
+    </div>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <h1 id="headline">Ваш ребёнок<br>в&nbsp;новогодней сказке</h1>
+        <p>Фото с&nbsp;Дедом Морозом, именное письмо, видеопоздравление и&nbsp;календарь на&nbsp;2027&nbsp;год.</p>
+        <a class="btn" href="#catalog">Выбрать подарок</a>
+      </div>
+      <div class="hero-art" data-preview-motion>
+        <img src="photo-0-v2.webp" alt="Ребёнок и Дед Мороз в красной шубе смотрят в раскрытую книгу" width="512" height="512">
+      </div>
+    </section>
+
+    <section id="catalog" aria-labelledby="photo-title">
+      <div class="section-title">
+        <h2 id="photo-title">Фото с&nbsp;Дедом Морозом</h2>
+        <p>Посмотрите девять сюжетов и&nbsp;выберите один любимый или&nbsp;любые три.</p>
+      </div>
+      <div id="story-previews" class="grid story-previews"></div>
+      <div class="photo-actions">
+        <div id="photo-choice" class="options" role="group" aria-label="Количество фотографий">
+          <button type="button" aria-pressed="true" data-photo="one">1&nbsp;фото · <span data-rub="199">199&nbsp;₽</span></button>
+          <button type="button" aria-pressed="false" data-photo="three">3&nbsp;фото · <span data-rub="449">449&nbsp;₽</span></button>
+        </div>
+        <button type="button" class="btn" data-order="one" id="photo-order">Выбрать сюжет</button>
+      </div>
+    </section>
+
+    <section id="letter" class="letter-feature" aria-labelledby="letter-title">
+      <figure class="letter-feature-image">
+        <a href="letter/example.png" target="_blank" rel="noopener" aria-label="Открыть пример письма Машеньке крупно" data-preview-motion data-zoom="letter/example.png">
+          <img src="letter/example.png" alt="Дед Мороз держит письмо Машеньке о её увлечении и мечте" width="940" height="1672" loading="lazy">
+          <span class="zoom-hint" aria-hidden="true">Увеличить</span>
+        </a>
+      </figure>
+      <div class="letter-feature-copy">
+        <h2 id="letter-title">Письмо от&nbsp;Деда Мороза</h2>
+        <p>Дед Мороз обратится к&nbsp;ребёнку по&nbsp;имени, упомянет возраст, любимое занятие, а&nbsp;по&nbsp;желанию&nbsp;- мечту или&nbsp;желанный подарок.</p>
+        <p class="letter-format">Вертикальное изображение PNG · 9:16 · 1080 × 1920</p>
+        <p><button type="button" class="quiet-link zoom-link" data-zoom="letter/example.png">Откройте пример, чтобы прочитать письмо целиком</button></p>
+        <p class="price" data-rub="149">149&nbsp;₽</p>
+        <a class="btn" href="letter.html">Заказать письмо</a>
+      </div>
+    </section>
+
+    <section id="calendars" aria-labelledby="calendar-title">
+      <div class="section-title">
+        <h2 id="calendar-title">Календари на&nbsp;2027&nbsp;год</h2>
+        <p>Все 12&nbsp;месяцев на&nbsp;одном листе. Вы&nbsp;получите цифровой файл для&nbsp;печати. Выберите оформление и&nbsp;посмотрите, как&nbsp;будет выглядеть лист.</p>
+      </div>
+      <div class="grid three">
+        <article class="card">
+          <figure class="calendar-stage" data-calendar-preview="personal"></figure>
+          <div class="body">
+            <h3>Зимний портрет</h3>
+            <p>Готовое фото ребёнка в&nbsp;зимнем оформлении.</p>
+            <p class="price" data-rub="149">149&nbsp;₽</p>
+            <a class="quiet-link calendar-sample-link" href="calendar-sample.html?design=collection-collection2-04-blue-winter-magic">Открыть образец крупно</a>
+            <button type="button" class="btn secondary" data-order="basic">Выбрать оформление</button>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="calendar-stage" data-calendar-preview="thematic"></figure>
+          <div class="body">
+            <h3>Новогодний календарь</h3>
+            <p>Создадим праздничную сцену с&nbsp;вашим ребёнком. Есть сюжеты с&nbsp;козочкой, снеговиком, Дедом Морозом и&nbsp;малышами.</p>
+            <p class="price" data-rub="249">249&nbsp;₽</p>
+            <a class="quiet-link calendar-sample-link" href="calendar-sample.html?design=latest-red-hat">Открыть образец крупно</a>
+            <button type="button" class="btn secondary" data-order="santa">Выбрать оформление</button>
+          </div>
+        </article>
+        <article class="card">
+          <figure class="calendar-stage" data-calendar-preview="family"></figure>
+          <div class="body">
+            <h3>Наша семья</h3>
+            <p>Семейные портреты и&nbsp;варианты с&nbsp;детьми. Выберите вертикальный или&nbsp;горизонтальный календарь для&nbsp;одного общего фото.</p>
+            <p class="price" data-rub="349">349&nbsp;₽</p>
+            <a class="quiet-link calendar-sample-link" href="calendar-sample.html?design=collection-collection3-05-family-white-goat">Открыть образец крупно</a>
+            <button type="button" class="btn secondary" data-order="family">Выбрать оформление</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="videos" aria-labelledby="video-title">
+      <div class="section-title">
+        <h2 id="video-title">Видеопоздравления от&nbsp;Деда Мороза</h2>
+        <p>Посмотрите кадры и&nbsp;прочитайте примеры поздравлений.</p>
+      </div>
+      <div class="grid video-list">
+        <article class="card video-card">
+          <figure class="video-stage">
+            <div class="video-preview video-preview--playable" data-preview-motion>
+              <video src="gifts/night-example.mp4" poster="gifts/night-poster.jpg?v=18" controls playsinline preload="none" width="656" height="1164" aria-label="Пример видео: Дед Мороз говорит в камеру, пока ребёнок спит на кровати позади"></video>
+            </div>
+            <figcaption>Пример видео · около 10&nbsp;секунд · нажмите, чтобы посмотреть</figcaption>
+          </figure>
+          <div class="body">
+            <h3>Дед Мороз приходил, пока ты&nbsp;спал</h3>
+            <p>Дед Мороз шепчет в&nbsp;камеру, пока ребёнок спит. Он&nbsp;рассказывает о&nbsp;своём ночном визите и&nbsp;поздравляет с&nbsp;Новым годом.</p>
+            <div class="video-example">
+              <p><strong>Пример поздравления</strong></p>
+              <blockquote>«Тише… Пока ты&nbsp;спал, я&nbsp;заглянул к&nbsp;тебе и&nbsp;оставил подарок под&nbsp;ёлкой. С&nbsp;Новым годом!»</blockquote>
+            </div>
+            <p class="price" data-rub="790">790&nbsp;₽</p>
+            <button type="button" class="btn" data-order="night">Посмотреть форму заказа</button>
+          </div>
+        </article>
+        <article class="card video-card">
+          <figure class="video-stage">
+            <div class="video-preview" data-preview-motion>
+              <img src="gifts/personal-video-frame.jpg?v=18" alt="Дед Мороз читает письмо у камина, слева на столике портрет ребёнка в рамке" loading="lazy" width="648" height="1152">
+              <span class="video-type"><span aria-hidden="true"></span>Видео</span>
+            </div>
+            <figcaption>Пример кадра · 20–25&nbsp;секунд</figcaption>
+          </figure>
+          <div class="body">
+            <h3>Именное видеопоздравление</h3>
+            <p>Дед Мороз читает письмо у&nbsp;камина и&nbsp;обращается к&nbsp;ребёнку по&nbsp;имени. Рядом видно фото ребёнка в&nbsp;рамке.</p>
+            <div class="video-example">
+              <p><strong>Пример поздравления</strong></p>
+              <blockquote>«Привет, Маша! Я&nbsp;узнал, что&nbsp;ты&nbsp;сама научилась кататься на&nbsp;коньках. Вот это&nbsp;здорово! Я&nbsp;приготовил для&nbsp;тебя особенный подарок. Желаю счастья, улыбок и&nbsp;исполнения желаний. С&nbsp;Новым годом!»</blockquote>
+            </div>
+            <p class="price" data-rub="990">990&nbsp;₽</p>
+            <button type="button" class="btn" data-order="video">Посмотреть форму заказа</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="bundle" aria-labelledby="bundle-title">
+      <article class="bundle">
+        <figure class="bundle-visual" role="img" aria-label="Два фото с Дедом Морозом, два календаря, именное письмо и кадр видеопоздравления">
+          <div class="bundle-gifts" data-preview-motion>
+            <img src="gifts/by-the-tree.jpg" alt="" loading="lazy" width="960" height="1200">
+            <img src="gifts/gift-by-the-tree.jpg" alt="" loading="lazy" width="960" height="1200">
+            <img class="bundle-letter" src="letter/example.png" alt="" width="940" height="1672" loading="lazy">
+            <div class="bundle-calendar" data-calendar-preview="personal"></div>
+            <div class="bundle-calendar" data-calendar-preview="thematic"></div>
+            <div class="bundle-video">
+              <img src="gifts/personal-video-frame.jpg?v=18" alt="" width="648" height="1152" loading="lazy">
+              <span class="bundle-video-label"><span aria-hidden="true"></span>Видео</span>
+            </div>
+          </div>
+        </figure>
+        <div class="body">
+          <h2 id="bundle-title">Новогодний набор</h2>
+          <p class="bundle-count">6&nbsp;подарков в&nbsp;одном заказе</p>
+          <ul>
+            <li>Два фото с&nbsp;Дедом Морозом</li>
+            <li>Два календаря на&nbsp;2027&nbsp;год: «Зимний портрет» и&nbsp;«Новогодний календарь»</li>
+            <li>Именное видеопоздравление у&nbsp;камина</li>
+            <li>Именное письмо от&nbsp;Деда Мороза</li>
+          </ul>
+          <div class="bundleprice">
+            <strong data-preview-motion data-rub="1490">1&nbsp;490&nbsp;₽</strong>
+            <div class="bundle-price-details">
+              <span><small>По&nbsp;отдельности</small><s data-derived-price="bundle-separate">1 935&nbsp;₽</s></span>
+              <span class="badge" data-derived-price="bundle-saving" data-prefix="Выгода ">Выгода 445&nbsp;₽</span>
+            </div>
+          </div>
+          <button type="button" class="btn" data-order="bundle">Посмотреть набор</button>
+        </div>
+      </article>
+    </section>
+
+    <section id="how" aria-labelledby="how-title">
+      <div class="section-title"><h2 id="how-title">Как это&nbsp;работает</h2></div>
+      <div class="grid three steps">
+        <article><h3>Выберите подарок</h3><p>Посмотрите примеры и&nbsp;выберите фото, письмо, календарь или&nbsp;видеопоздравление.</p></article>
+        <article><h3>Добавьте фото и&nbsp;детали</h3><p>Для письма укажите имя, возраст, увлечение и&nbsp;мечту ребёнка. Для видео добавьте, за&nbsp;что&nbsp;его&nbsp;похвалить.</p></article>
+        <article><h3>Получите цифровой файл</h3><p>Письмо можно скачать, фото и&nbsp;календарь распечатать, а&nbsp;видео отправить близким.</p></article>
+      </div>
+      <div class="faq">
+        <details><summary>Какое фото подойдёт?</summary><p>Выберите чёткий снимок при&nbsp;хорошем освещении. Для семейного календаря нужен один общий кадр, где лица видны и&nbsp;не&nbsp;перекрывают друг друга.</p></details>
+        <details><summary>Как сохраняется сходство?</summary><p>Для «Зимнего портрета» и&nbsp;«Нашей семьи» берём исходный снимок и&nbsp;меняем оформление. В&nbsp;именном видео вставляем фото в&nbsp;рамку как&nbsp;есть. Для новой праздничной сцены сходство зависит от&nbsp;исходного снимка.</p></details>
+        <details><summary>Что я&nbsp;получу?</summary><p>Один или&nbsp;три фотосюжета, однолистовой календарь, именное письмо в&nbsp;PNG или&nbsp;видео. В&nbsp;набор входят два фото, «Зимний портрет» и&nbsp;«Новогодний календарь», именное видео и&nbsp;письмо.</p></details>
+        <details><summary>Сколько ждать?</summary><p>Письмо готово сразу. Фото и&nbsp;календари обычно приходят в&nbsp;течение 15&nbsp;минут, в&nbsp;пиковые дни до&nbsp;2&nbsp;часов. Видео готовим до&nbsp;24&nbsp;часов.</p></details>
+        <details><summary>Как я&nbsp;получу файлы?</summary><p>После оплаты откроется страница вашего заказа. Готовые файлы появятся на&nbsp;ней, а&nbsp;ссылку на&nbsp;неё пришлём на&nbsp;почту. Файлы видны только по&nbsp;вашей личной ссылке.</p></details>
+        <details><summary>А&nbsp;если не&nbsp;понравится?</summary><p>Переделаем бесплатно один раз. Если и&nbsp;второй вариант не&nbsp;понравится, вернём деньги.</p></details>
+        <details><summary>В&nbsp;семье двое детей. Как быть?</summary><p>Выберите календарь «Наша семья»: он&nbsp;делается по&nbsp;одному общему фото, где дети вместе. Для фото с&nbsp;Дедом Морозом, письма и&nbsp;видео оформите заказ на&nbsp;каждого ребёнка.</p></details>
+        <details><summary>Как распечатать календарь?</summary><p>Пришлём файл в&nbsp;высоком качестве для&nbsp;печати на&nbsp;листе А4. Его примут в&nbsp;любом фотосалоне или&nbsp;копицентре, можно распечатать и&nbsp;дома.</p></details>
+        <details><summary>Можно оплатить из&nbsp;другой страны?</summary><p>Да. Переключите валюту на&nbsp;доллары в&nbsp;шапке сайта и&nbsp;оплатите картой зарубежного банка.</p></details>
+      </div>
+    </section>
+
+    <section id="safe" class="safe" aria-labelledby="safe-title">
+      <div class="safe-copy">
+        <h2 id="safe-title">Фото вашего ребёнка&nbsp;- только для&nbsp;вашего подарка</h2>
+        <p>Мы&nbsp;понимаем, как&nbsp;важно, где&nbsp;окажутся детские фотографии. Поэтому правила простые и&nbsp;прописаны в&nbsp;политике конфиденциальности.</p>
+      </div>
+      <ol class="safe-list">
+        <li><b>1</b><span>Фото используем только для&nbsp;вашего заказа и&nbsp;нигде не&nbsp;публикуем.</span></li>
+        <li><b>2</b><span>Исходные фото удаляем через 7&nbsp;дней после выполнения заказа.</span></li>
+        <li><b>3</b><span>Готовые файлы видны только по&nbsp;вашей личной ссылке.</span></li>
+        <li><b>4</b><span>В&nbsp;примеры на&nbsp;сайт попадают работы только с&nbsp;письменного согласия родителей.</span></li>
+      </ol>
+    </section>
+
+    <section id="partner" class="partner-promo" aria-labelledby="partner-title">
+      <div class="partner-promo-copy">
+        <h2 id="partner-title">Рекомендуйте&nbsp;- и&nbsp;получайте 20% с&nbsp;каждого заказа</h2>
+        <p>Поделитесь ссылкой в&nbsp;родительском чате, блоге или&nbsp;с&nbsp;клиентами. Пригласите в&nbsp;партнёры подругу&nbsp;- и&nbsp;получайте ещё&nbsp;5% с&nbsp;её&nbsp;продаж.</p>
+        <a class="btn" href="partners.html">Стать партнёром</a>
+      </div>
+      <div class="levels">
+        <div class="level"><b>20%</b><span>с&nbsp;каждого заказа клиентов, пришедших по&nbsp;вашей ссылке или&nbsp;промокоду</span></div>
+        <div class="level level--second"><b>+5%</b><span>с&nbsp;заказов клиентов партнёров, которых пригласили вы</span></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>© 2026&nbsp;Новогоднее чудо<br>ИП&nbsp;Бовдуй Ирина, плательщик НПД<br>ИНН&nbsp;___________ · ОГРНИП&nbsp;___________</div>
+      <div class="footer-links"><a href="#">Публичная оферта</a><a href="#">Политика конфиденциальности</a><a href="partners.html#terms">Условия партнёрской программы</a></div>
+      <div>Прототип: Ирина Бовдуй</div>
+    </div>
+  </footer>
+
+  <dialog id="order" aria-labelledby="order-title">
+    <div class="dialog-body">
+      <form method="dialog" class="close-form"><button aria-label="Закрыть" class="close">×</button></form>
+      <h2 id="order-title" tabindex="-1"></h2>
+      <p id="order-desc"></p>
+      <p class="price" id="order-price"></p>
+      <div id="order-form">
+      <div id="choices" hidden></div>
+      <div id="order-photo" hidden>
+        <label><span id="photo-label">Фото ребёнка</span><input type="file" id="child-photo" accept="image/*" aria-describedby="photo-hint"></label>
+        <p id="photo-hint">Для проверки формы можно выбрать тестовое изображение.</p>
+      </div>
+      <fieldset id="video-fields" class="order-fieldset" hidden>
+        <legend>Информация для&nbsp;видео</legend>
+        <label>Имя ребёнка<input id="child-name" placeholder="Например, Маша" maxlength="60" autocomplete="off"></label>
+        <label>За&nbsp;что&nbsp;похвалить<textarea id="child-praise" rows="2" placeholder="Научилась кататься на коньках" maxlength="300"></textarea></label>
+        <label>Какой подарок упомянуть (по&nbsp;желанию)<textarea id="child-gift" rows="2" placeholder="Например, набор для рисования" aria-describedby="gift-hint" maxlength="150"></textarea></label>
+        <p id="gift-hint">Оставьте поле пустым, если хотите сохранить сюрприз.</p>
+      </fieldset>
+      <fieldset id="bundle-letter-fields" class="order-fieldset" hidden>
+        <legend>Информация для&nbsp;письма</legend>
+        <p class="fieldset-hint">Имя ребёнка возьмём из&nbsp;информации для&nbsp;видео.</p>
+        <label>Возраст ребёнка<input id="bundle-letter-age" type="number" min="0" max="99" step="1" inputmode="numeric" placeholder="Например, 5" required></label>
+        <label>Чем любит заниматься<textarea id="bundle-letter-hobby" rows="2" maxlength="140" placeholder="Например, кататься на коньках" required></textarea></label>
+        <label>Мечта или&nbsp;желанный подарок (по&nbsp;желанию)<textarea id="bundle-letter-wish" rows="2" maxlength="140" placeholder="Например, увидеть море или получить набор для рисования" aria-describedby="bundle-wish-hint"></textarea></label>
+        <p id="bundle-wish-hint" class="fieldset-hint">Можно оставить пустым. Тогда Дед Мороз просто пожелает, чтобы сбылись все&nbsp;мечты.</p>
+      </fieldset>
+      <label>Почта для&nbsp;готовых файлов<input id="order-email" type="email" inputmode="email" autocomplete="email" spellcheck="false" placeholder="Например, mama@mail.ru" maxlength="120"></label>
+      <div class="consents">
+        <label class="consent"><input type="checkbox" id="consent-offer"><span>Принимаю условия <a href="#">публичной оферты</a></span></label>
+        <label class="consent"><input type="checkbox" id="consent-data"><span>Как родитель (законный представитель) даю <a href="#">согласие на&nbsp;обработку персональных данных</a> моих и&nbsp;ребёнка, включая фото</span></label>
+      </div>
+      <button type="button" class="btn" id="order-demo">Перейти к&nbsp;оплате</button>
+      <p aria-live="polite" id="order-status"></p>
+      </div>
+
+      <div id="journey" class="journey" hidden>
+        <ol class="journey-steps" aria-label="Этапы заказа">
+          <li data-step="pay">Оплата</li>
+          <li data-step="work">Готовим</li>
+          <li data-step="done">Готово</li>
+        </ol>
+
+        <div class="journey-panel" data-panel="pay">
+          <p class="journey-note">Демо: здесь откроется страница оплаты Продамуса</p>
+          <div class="pay-card">
+            <p class="pay-row"><span>Заказ</span><strong id="pay-title"></strong></p>
+            <p class="pay-row"><span>Почта</span><strong id="pay-email"></strong></p>
+            <p class="pay-row pay-total"><span>К&nbsp;оплате</span><strong id="pay-sum"></strong></p>
+          </div>
+          <button type="button" class="btn" id="pay-demo">Оплатить (демо, без&nbsp;списания)</button>
+          <button type="button" class="quiet-link journey-back" id="pay-back">Вернуться к&nbsp;заказу</button>
+        </div>
+
+        <div class="journey-panel" data-panel="work" hidden>
+          <h3>Оплата прошла. Готовим ваш подарок</h3>
+          <p id="work-eta"></p>
+          <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-labelledby="work-stage"><span id="progress-bar"></span></div>
+          <p class="work-stage" id="work-stage" aria-live="polite"></p>
+          <p class="journey-note">В&nbsp;демо всё ускорено до&nbsp;нескольких секунд. Страницу можно закрыть: файл придёт на&nbsp;почту.</p>
+        </div>
+
+        <div class="journey-panel" data-panel="done" hidden>
+          <h3>Готово!</h3>
+          <p id="done-text"></p>
+          <div class="done-images" id="done-images"></div>
+          <div class="done-actions">
+            <button type="button" class="btn" id="done-download">Скачать</button>
+            <button type="button" class="btn secondary" id="done-redo">Переделать бесплатно</button>
+          </div>
+          <p class="journey-note" id="done-note" aria-live="polite">В&nbsp;демо показан пример из&nbsp;каталога. В&nbsp;рабочей версии здесь будет подарок с&nbsp;фото вашего ребёнка.</p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="sample" class="sample-dialog" aria-label="Образец календаря крупно">
+    <div class="sample-bar">
+      <button type="button" class="btn" id="sample-back">← Назад к&nbsp;выбору</button>
+    </div>
+    <iframe id="sample-frame" title="Образец календаря крупно"></iframe>
+  </dialog>
+
+  <dialog id="zoom" class="zoom-dialog" aria-label="Письмо от Деда Мороза крупно">
+    <form method="dialog" class="close-form"><button aria-label="Закрыть" class="close">×</button></form>
+    <img id="zoom-image" width="940" height="1672" alt="Пример письма от Деда Мороза для Машеньки">
+  </dialog>
+</body>
+</html>

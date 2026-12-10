@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f0f7ff">
+  <title>Именное письмо от Деда Мороза · Новогоднее чудо</title>
+  <link rel="stylesheet" href="style.css?v=32">
+  <link rel="stylesheet" href="theme.css?v=14">
+  <link rel="stylesheet" href="snow.css?v=16">
+  <script defer src="snow.js?v=17"></script>
+  <link rel="stylesheet" href="letter.css?v=19">
+  <script defer src="site.js?v=1"></script>
+  <script defer src="currency.js?v=1"></script>
+  <script defer src="letter.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Перейти к&nbsp;содержимому</a>
+  <main id="content" class="wrap letter-workspace">
+    <div class="snow-controls">
+      <a class="quiet-link" href="index.html#letter">К&nbsp;подаркам</a>
+      <span data-currency-slot></span>
+    </div>
+    <div class="letter-heading">
+      <h1>Письмо от&nbsp;Деда Мороза</h1>
+      <p>Несколько деталей о&nbsp;ребёнке помогут сделать поздравление личным.</p>
+      <p class="price" data-rub="149">149&nbsp;₽</p>
+    </div>
+    <div class="letter-layout">
+      <form id="letter-form" class="letter-form" autocomplete="off">
+        <h2>Данные для&nbsp;письма</h2>
+        <label>Имя ребёнка
+          <input id="letter-name" maxlength="48" placeholder="Например, Машенька" required>
+        </label>
+        <label>Возраст ребёнка
+          <input id="letter-age" type="number" min="0" max="99" step="1" inputmode="numeric" placeholder="Например, 5" required>
+        </label>
+        <label>Чем любит заниматься
+          <textarea id="letter-hobby" rows="2" maxlength="140" placeholder="Например, играть в куклы" required></textarea>
+        </label>
+        <label>О&nbsp;чём мечтает или&nbsp;какой подарок хочет (по&nbsp;желанию)
+          <textarea id="letter-wish" rows="2" maxlength="140" placeholder="Например, кукольный домик или увидеть море" aria-describedby="letter-wish-hint"></textarea>
+        </label>
+        <p id="letter-wish-hint" class="letter-hint">Можно оставить пустым. Тогда Дед Мороз просто пожелает, чтобы сбылись все&nbsp;мечты.</p>
+        <div class="consents">
+          <label class="consent"><input type="checkbox" required><span>Принимаю условия <a href="#">публичной оферты</a></span></label>
+          <label class="consent"><input type="checkbox" required><span>Как родитель (законный представитель) даю <a href="#">согласие на&nbsp;обработку персональных данных</a> моих и&nbsp;ребёнка</span></label>
+        </div>
+        <div class="letter-form-actions">
+          <button type="submit" id="letter-download" class="btn" disabled>Скачать письмо</button>
+          <p id="letter-status" role="status">Заполните имя, возраст и&nbsp;любимое занятие, чтобы скачать своё письмо.</p>
+        </div>
+        <p class="letter-format">PNG · 9:16 · 1080 × 1920. В&nbsp;демо письмо скачивается без&nbsp;оплаты. Данные остаются в&nbsp;браузере.</p>
+      </form>
+      <div class="letter-result" id="letter-result">
+        <figure>
+          <img id="letter-example" src="letter/example.png" alt="Образец письма от Деда Мороза для Машеньки" width="940" height="1672">
+          <canvas id="letter-canvas" width="1080" height="1920" role="img" aria-label="Ваше персональное письмо от Деда Мороза" hidden></canvas>
+          <figcaption id="letter-caption">Пример письма для&nbsp;Машеньки</figcaption>
+        </figure>
+        <details id="letter-readable" hidden>
+          <summary>Прочитать текст письма</summary>
+          <div id="letter-transcript"></div>
+        </details>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
