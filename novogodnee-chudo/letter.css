@@ -175,3 +175,13 @@
   .letter-feature-copy { grid-row: 1; }
   .letter-feature-image a { width: min(100%, 20rem); }
 }
+/* Телефон: название → фото письма → описание → цена и кнопка (просьба Ирины 11.12.2026) */
+@media (max-width: 670px) {
+  .letter-feature-copy { display: contents; }
+  .letter-feature > * { order: 2; }
+  .letter-feature-copy > h2 { order: 0; padding: clamp(1.2rem, 4.5vw, 3.6rem) clamp(1.2rem, 4.5vw, 3.6rem) .9rem; }
+  .letter-feature-image { order: 1; }
+  .letter-feature-copy > :not(h2) { padding-inline: clamp(1.2rem, 4.5vw, 3.6rem); }
+  .letter-feature-copy > h2 + p { margin-top: 1rem; }
+  .letter-feature-copy > :last-child { margin-bottom: clamp(1.2rem, 4.5vw, 3.6rem); justify-self: start; margin-left: clamp(1.2rem, 4.5vw, 3.6rem); padding-inline: 1.06rem; }
+}

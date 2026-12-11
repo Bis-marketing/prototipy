@@ -63,3 +63,6 @@ th,td{border-color:var(--line)}
 #order .dialog-top .close{position:static}
 /* Значок видео внизу кадра: кнопка «плей» и длительность (11.12.2026) */
 .video-type > span{width:.75rem;height:.85rem;clip-path:polygon(0 0,100% 50%,0 100%)}
+/* Набор: заголовки «Информация для видео» и «Информация для письма» - красные, заметные (11.12.2026) */
+.order-fieldset legend,#video-fields legend,#bundle-letter-fields legend{color:#c8102e;font-size:1.2rem}
+.order-fieldset{border-color:#c8102e66}
