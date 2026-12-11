@@ -21,30 +21,30 @@ const thematicDesign = {title: 'Выберите один сюжет кален�
 const products = {
   one: {
     title: 'Одно фото с Дедом Морозом',
-    price: 199,
+    price: 249,
     choices: [{title: 'Выберите один сюжет', templates: story, limit: 1}]
   },
   three: {
     title: 'Три фото с Дедом Морозом',
-    price: 449,
+    price: 549,
     choices: [photoSet]
   },
   basic: {
     title: 'Календарь «Зимний портрет»',
     description: 'Готовое фото ребёнка в выбранном оформлении.',
-    price: 149,
+    price: 199,
     choices: [{title: 'Выберите один дизайн', templates: calendarDesigns.personal, limit: 1, formats: true, category: 'personal'}]
   },
   santa: {
     title: 'Новогодний календарь',
     description: 'Новая праздничная сцена с вашим ребёнком.',
-    price: 249,
+    price: 299,
     choices: [thematicDesign]
   },
   family: {
     title: 'Календарь «Наша семья»',
     description: 'Ваше общее семейное фото в выбранном оформлении.',
-    price: 349,
+    price: 399,
     photoLabel: 'Общее фото семьи',
     choices: [{title: 'Выберите формат и дизайн', templates: calendarDesigns.family, limit: 1, formats: true, category: 'family'}]
   },
@@ -63,7 +63,7 @@ const products = {
   bundle: {
     title: 'Новогодний набор',
     description: 'Два фото с Дедом Морозом, «Зимний портрет», «Новогодний календарь», именное видео у камина и письмо от Деда Мороза.',
-    price: 1490,
+    price: 1669,
     personalized: true,
     choices: [bundlePhotoSet, bundlePortrait, {...thematicDesign, title: 'Второй календарь: «Новогодний календарь»'}]
   }

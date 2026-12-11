@@ -220,7 +220,7 @@ for (const [category, order] of Object.entries(calendarDisplayOrder)) {
 const featuredCalendarIds = {
   personal: 'collection-collection2-04-blue-winter-magic',
   thematic: 'latest-red-hat',
-  family: 'collection-collection3-05-family-white-goat'
+  family: 'family-festive-portrait'
 };
 
 // Each month is a window onto the same transparent PNG, measured in source pixels.

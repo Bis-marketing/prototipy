@@ -40,3 +40,19 @@ input,textarea{border-color:color-mix(in srgb,var(--red),#888 55%)}
 .template{background:var(--wash)}
 th,td{border-color:var(--line)}
 @media(max-width:520px){header{margin-bottom:.65rem}.hero-copy:before{opacity:.7}}
+/* Кнопка «Посмотреть набор» - праздничная красная (просьба Ирины 11.12.2026) */
+.bundle .btn{background:#c8102e;border-color:#c8102e;color:#fff;box-shadow:0 .25rem .9rem #c8102e55}
+.bundle .btn:hover{background:#a00d25;border-color:#a00d25;color:#fff}
+.bundle .btn:focus-visible{outline-color:#fff}
+/* Кнопки «Посмотреть варианты» у календарей - красные, чтобы было видно, что вариантов много (11.12.2026) */
+.card .btn.calendar-more{background:#c8102e;border-color:#c8102e;color:#fff}
+.card .btn.calendar-more:hover{background:#a00d25;border-color:#a00d25;color:#fff}
+/* Блок «Фото вашего ребёнка» - компактный: заголовок сверху, 3 пункта в ряд (11.12.2026) */
+.safe{grid-template-columns:minmax(0,1fr);gap:1rem;padding:clamp(1rem,2.5vw,1.6rem)}
+.safe-copy{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem 1.2rem}
+.safe-copy h2{font-size:clamp(1.45rem,2.4vw,1.9rem)}
+.safe-copy p{margin-top:0;font-size:.95rem;max-width:60ch}
+.safe-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.safe-list li{padding:.65rem .9rem;gap:.6rem;font-size:.95rem;line-height:1.4}
+.safe-list b{width:1.1rem;font-size:1.15rem}
+@media(max-width:720px){.safe-list{grid-template-columns:minmax(0,1fr)}}
