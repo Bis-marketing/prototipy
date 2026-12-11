@@ -479,3 +479,30 @@ function openSample(href) {
 byId('sample-back').addEventListener('click', () => sampleDialog.close());
 sampleDialog.addEventListener('click', event => { if (event.target === sampleDialog) sampleDialog.close(); });
 sampleDialog.addEventListener('close', () => { sampleFrame.removeAttribute('src'); });
+
+// Кнопка «назад» на телефоне закрывает открытое окно, а не уводит с сайта (11.12.2026)
+(function () {
+  const modals = ['order', 'sample', 'zoom'].map(byId).filter(Boolean);
+  const stack = [];
+  let ignorePop = 0;
+  modals.forEach(modal => {
+    const open = modal.showModal.bind(modal);
+    modal.showModal = () => {
+      open();
+      stack.push(modal);
+      history.pushState({modal: modal.id}, '');
+    };
+    modal.addEventListener('close', () => {
+      const index = stack.lastIndexOf(modal);
+      if (index < 0) return; // окно уже закрыто кнопкой «назад» телефона
+      stack.splice(index, 1);
+      ignorePop++;
+      history.back();
+    });
+  });
+  addEventListener('popstate', () => {
+    if (ignorePop) { ignorePop--; return; }
+    const modal = stack.pop();
+    if (modal && modal.open) modal.close();
+  });
+})();
