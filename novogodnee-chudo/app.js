@@ -48,12 +48,6 @@ const products = {
     photoLabel: 'Общее фото семьи',
     choices: [{title: 'Выберите формат и дизайн', templates: calendarDesigns.family, limit: 1, formats: true, category: 'family'}]
   },
-  night: {
-    title: 'Дед Мороз приходил, пока ты спал',
-    description: 'Короткое видео, в котором Дед Мороз тихо говорит в камеру.',
-    price: 790,
-    photoLabel: 'Фото спящего ребёнка'
-  },
   video: {
     title: 'Именное видеопоздравление',
     description: 'Дед Мороз читает письмо у камина. Фото ребёнка видно в рамке.',
