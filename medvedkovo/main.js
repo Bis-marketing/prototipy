@@ -46,15 +46,6 @@
   document.querySelectorAll('[data-go]').forEach(b => b.onclick = () => {
     const s = [...document.querySelectorAll('.strip')].find(e => e.offsetParent); s.scrollBy({ left: +b.dataset.go * innerWidth * .6, behavior: calm.matches ? 'auto' : 'smooth' });
   });
-  // акция: сама считает оставшиеся дни и исчезает после срока
-  document.querySelectorAll('[data-until]').forEach(e => {
-    const end = new Date(e.dataset.until + 'T23:59'), n = Math.floor((end - new Date()) / 864e5), d = e.querySelector('.pr-d');
-    if (n < 0) { e.hidden = true; return; }
-    if (!n) { d.querySelector('b').remove(); d.querySelector('span').textContent = 'Сегодня последний день'; d.hidden = false; return; }
-    const w = n % 10 === 1 && n % 100 !== 11 ? ['остался', 'день'] : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? ['осталось', 'дня'] : ['осталось', 'дней'];
-    d.querySelector('b').textContent = n; d.querySelector('span').textContent = w[1] + ' ' + w[0]; d.hidden = false;
-  });
-
   // листание фото домиков: стрелки, миниатюры, свайп
   const sliders = [...document.querySelectorAll('.house')].map(h => {
     const tr = h.querySelector('.sl-track'), num = h.querySelector('.sl-n'), vis = s => [...h.querySelectorAll(s)].filter(e => !e.classList.contains(root.dataset.season === 'zima' ? 'leto' : 'zima'));

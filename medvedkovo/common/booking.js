@@ -49,15 +49,11 @@
     const perDay = H.price + exA * EX_ADULT + exK * EX_KID;
     lines.push([H.name + (n ? ', ' + nightsWord(n) : ', сутки'), H.price * k]);
     if (exA + exK) lines.push(['Доплата: ещё ' + guestsWord(exA + exK), (exA * EX_ADULT + exK * EX_KID) * k]);
-    let total = perDay * k, promo = false;
-    if (n >= 3) {
-      const y = state.in.getFullYear();
-      if (state.in >= new Date(y, 9, 1) && state.out <= new Date(y, 11, 30)) { promo = true; total -= perDay; lines.push(['Акция 3=2: третьи сутки в подарок', -perDay]); }
-    }
+    let total = perDay * k;
     if (state.banya) { const b = banyaCost(people); total += b; lines.push(['Русская баня, до 4 часов', b]); }
     let peak = false;
     for (let i = 0; i < n; i++) if (isPeak(add(state.in, i))) peak = true;
-    return { lines, total, peak, promo, n, ready: n > 0, over: people > H.max };
+    return { lines, total, peak, n, ready: n > 0, over: people > H.max };
   }
 
   function pick(d) {
