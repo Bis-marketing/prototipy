@@ -14,7 +14,7 @@
     await ready(s);
     const b = sw.getBoundingClientRect();
     root.style.setProperty('--tx', b.left + b.width / 2 + 'px'); root.style.setProperty('--ty', b.top + b.height / 2 + 'px');
-    const apply = () => { root.dataset.season = s; try { localStorage.sezon = s; } catch (e) {} sync(); sw.dispatchEvent(new Event('season')); };
+    const apply = () => { root.dataset.season = s; sync(); sw.dispatchEvent(new Event('season')); };
     if (document.startViewTransition && !calm.matches) { const t = document.startViewTransition(apply); t.finished.finally(() => { busy = false; }); }
     else { apply(); busy = false; }
   });
@@ -58,15 +58,35 @@
   // листание фото домиков: стрелки, миниатюры, свайп
   const sliders = [...document.querySelectorAll('.house')].map(h => {
     const tr = h.querySelector('.sl-track'), num = h.querySelector('.sl-n'), vis = s => [...h.querySelectorAll(s)].filter(e => !e.classList.contains(root.dataset.season === 'zima' ? 'leto' : 'zima'));
-    let cur = -1, lock = 0;
-    const show = i => { if (i === cur) return; cur = i; num.textContent = i + 1 + ' / ' + vis('.sl-track img').length; vis('.th button').forEach((b, k) => b.setAttribute('aria-current', k === i)); const x = vis('.sl-track img')[i + 1]; if (x) x.loading = 'eager'; };
-    const go = i => { const n = vis('.sl-track img').length, to = (i + n) % n, far = Math.abs(to - cur) > 1; lock = performance.now() + 700; show(to); tr.scrollTo({ left: to * tr.clientWidth, behavior: far || calm.matches ? 'instant' : 'smooth' }); };
-    const upd = () => { if (performance.now() > lock) show(Math.round(tr.scrollLeft / tr.clientWidth)); };
-    tr.addEventListener('scrollend', () => { lock = 0; upd(); });
-    tr.addEventListener('scroll', upd, { passive: true });
+    const imgs = () => vis('.sl-track img'); let cur = 0, near = false;
+    const load = () => { if (near) { const l = imgs(), n = l.length; [cur, cur + 1, cur - 1].forEach(i => { l[(i + n) % n].loading = 'eager'; }); } };
+    // лента сдвигается целиком на одно фото, без прокрутки браузера: на телефоне ничего не дёргается
+    const go = (i, jump) => {
+      const n = imgs().length, to = (i + n) % n;
+      tr.classList.toggle('still', !!jump || Math.abs(to - cur) > 1); cur = to; tr.style.transform = `translate3d(${-100 * to}%,0,0)`;
+      num.textContent = to + 1 + ' / ' + n; vis('.th button').forEach((b, k) => b.setAttribute('aria-current', k === to)); load();
+    };
     h.querySelector('.prev').onclick = () => go(cur - 1); h.querySelector('.next').onclick = () => go(cur + 1);
     h.querySelectorAll('.th button').forEach(b => b.onclick = () => go(vis('.th button').indexOf(b)));
-    const reset = () => { tr.scrollTo({ left: 0, behavior: 'instant' }); cur = -1; upd(); }; reset();
+    tr.addEventListener('keydown', e => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d) { e.preventDefault(); go(cur + d); } });
+    // свайп пальцем или мышью
+    let g = null;
+    tr.addEventListener('dragstart', e => e.preventDefault());
+    tr.addEventListener('pointerdown', e => { if (e.isPrimary && !e.button) g = { id: e.pointerId, x: e.clientX, y: e.clientY, d: 0, on: false }; else g = null; });
+    tr.addEventListener('pointermove', e => {
+      if (!g || e.pointerId !== g.id) return;
+      const d = e.clientX - g.x;
+      if (!g.on) { if (Math.abs(d) < 8 || Math.abs(d) < Math.abs(e.clientY - g.y)) return; g.on = true; tr.setPointerCapture(g.id); tr.classList.add('still'); }
+      g.d = d; const edge = (!cur && d > 0) || (cur === imgs().length - 1 && d < 0);
+      tr.style.transform = `translate3d(calc(${-100 * cur}% + ${edge ? d / 4 : d}px),0,0)`;
+    });
+    const end = e => {
+      if (!g || e.pointerId !== g.id) return; const { on, d } = g; g = null; if (!on) return;
+      const to = cur + (e.type === 'pointerup' && Math.abs(d) > 45 ? -Math.sign(d) : 0); go(Math.max(0, Math.min(imgs().length - 1, to)));
+    };
+    tr.addEventListener('pointerup', end); tr.addEventListener('pointercancel', end);
+    new IntersectionObserver(([e], o) => { if (e.isIntersecting) { near = true; load(); o.disconnect(); } }, { rootMargin: '600px' }).observe(h);
+    const reset = () => go(0, true); reset();
     return reset;
   });
   sw.addEventListener('season', () => sliders.forEach(f => f()));

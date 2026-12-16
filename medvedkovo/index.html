@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-<html lang="ru" data-season="leto">
+<html lang="ru" data-season="zima">
 <head>
 <meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Домик в аренду за городом, 3 км от Ярославля: база отдыха Медведково</title>
 <meta name="description" content="Домики и коттеджи в аренду на берегу Которосли, 3 км от Ярославля. Камин, русская баня на дровах, пляж и причал. От 4 000 ₽ в сутки.">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#13261b">
-<script>(()=>{let s=new URLSearchParams(location.search).get('sezon');try{s=s||localStorage.sezon}catch(e){}const m=new Date().getMonth();if(s!=='leto'&&s!=='zima')s=m>=10||m<=2?'zima':'leto';document.documentElement.dataset.season=s})()</script>
+<!-- Сезон при открытии: data-season="zima" или "leto" в теге html выше. Для ссылки сразу на лето: ?sezon=leto -->
+<script>(()=>{const s=new URLSearchParams(location.search).get('sezon');if(s==='leto'||s==='zima')document.documentElement.dataset.season=s})()</script>
 <link rel="preload" href="./fonts/Forum-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./common/base.css"><link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="./common/base.css?v=2"><link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#doma">Перейти к&nbsp;домикам</a>
@@ -234,5 +235,5 @@
 </div></footer>
 <div class="mbar"><a href="tel:+79109716164">Позвонить</a><a class="btn" href="#bron" data-book>Выбрать даты</a></div>
 <dialog class="b-dlg" id="b-dlg" aria-labelledby="b-dt"><div class="b-dh"><h2 id="b-dt">Когда вас ждать?</h2><button type="button" class="b-x" aria-label="Закрыть"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div></dialog>
-<script src="./common/booking.js"></script><script src="main.js"></script>
+<script src="./common/booking.js?v=2"></script><script src="main.js?v=2"></script>
 </body></html>
